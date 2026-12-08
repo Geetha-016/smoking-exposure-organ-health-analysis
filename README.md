@@ -35,7 +35,7 @@ The project uses four CSV files containing synthetic patient and organ assessmen
 | `patients.csv` | 10,000 | Patient demographics, smoking history, and health measurements |
 | `organ_assessments.csv` | 50,000 | Simulated health assessments across five organs |
 | `conditions.csv` | 13,331 | Flagged health conditions associated with patients |
-| `organ_image_lookup.csv` | 15 | Organ images mapped to simulated health status |
+| `organ_image_lookup.csv` | 16 | Organ images mapped to simulated health status |
 
 ### Key Dataset Attributes
 
